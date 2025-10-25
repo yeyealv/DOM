@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 5 - Contador</title>
+</head>
+
+  <script>
+    let clics = 0;
+    function contar() {
+      clics++;
+      document.getElementById("contador").innerText = "Clics: " + clics;
+    }
+  </script>
+<style>
+    body{
+        background-image: url('https://us.123rf.com/450wm/salmanalfa/salmanalfa2012/salmanalfa201201349/162756659-fondo-abstracto-azul-oscuro-con-concepto-corporativo-moderno.jpg?ver=6');
+        text-align: center;
+        padding: 120px;
+        margin-top: 80px;
+        color: aliceblue;
+        background-size: cover
+    }
+</style>
+<body>
+    <h1>¿Cuantos click puedes hacer?</h1>
+  <button onclick="contar()">Haz clic</button>
+  <h1 id="contador">Clics: 0</h1>
+
+</body>
+</html>

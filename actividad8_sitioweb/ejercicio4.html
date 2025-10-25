@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 4 - Cambiar fondo</title>
+</head>
+ <script>
+    function cambiarFondo() {
+      const secciones = document.querySelectorAll("section");
+      secciones.forEach(sec => {
+        sec.style.backgroundColor = "#ffe08a";
+        sec.style.padding = "50px";
+        sec.style.margin = "10px 0";
+      });
+    }
+  </script>
+  <style>
+    body{
+        text-align: center;
+        background-image: url('https://www.fiftysounds.com/images/graphics/white-low-poly-background-338.jpg');
+        color: rgb(0, 0, 0);
+        padding: 20px;
+        margin-top: 36px;
+    }
+  </style>
+
+<body>
+    <h1>Texto para agregar un color de fondo</h1>
+  <section>hola</section>
+  <br>
+  <section>como </section>
+  <br>
+  <section>Estas?</section>
+  <br>
+  <button onclick="cambiarFondo()">Cambiar fondo</button>
+</body>
+</html>

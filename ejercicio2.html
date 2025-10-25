@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cambiar color</title>
+</head>
+<style>
+body{
+    text-align: center;
+    padding: 150px;
+    background-image: url('https://static.vecteezy.com/system/resources/previews/002/375/040/non_2x/modern-white-background-free-vector.jpg');
+    color: rgb(7, 88, 168);
+    background-size: cover
+}
+p{
+    margin-bottom: 40px;
+}
+</style>
+
+<script>
+    function cambiarColor() {
+      const notas = document.getElementsByClassName("nota");
+      for (let i = 0; i < notas.length; i++) {
+        notas[i].style.color = "black";
+      }
+    }
+  </script>
+<body>
+    <h1>Mi top de canciones de regional mexicano</h1>
+  <p class="nota">14-14 de Peso pluma.</p>
+  <p class="nota">El hombre del equipo de Maximo Grado.</p>
+  <p class="nota">Diamantes de Natanael cano.</p>
+  <button onclick="cambiarColor()">Cambiar color</button>
+
+</body>
+</html>
